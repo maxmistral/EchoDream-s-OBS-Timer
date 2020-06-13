@@ -24,4 +24,5 @@ You can also visit my website https://echodream.eu.
 
 Enjoy !
 
+[![Codacy Badge](https://api.codacy.com/project/badge/Grade/a5697fbcb8204c55aa96c6a65b51e35d)](https://app.codacy.com/manual/maxmistral.polo/EchoDream-s-OBS-Timer?utm_source=github.com&utm_medium=referral&utm_content=maxmistral/EchoDream-s-OBS-Timer&utm_campaign=Badge_Grade_Dashboard)
 [![Coverage Status](https://coveralls.io/repos/github/maxmistral/EchoDream-s-OBS-Timer/badge.svg?branch=Release-Master)](https://coveralls.io/github/maxmistral/EchoDream-s-OBS-Timer?branch=Release-Master)
